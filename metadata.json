@@ -1,0 +1,6 @@
+{
+  "name": "BluePeak Plumbing",
+  "description": "Premium luxury plumbing services serving Birmingham, Solihull, and Smethwick with a 24/7 emergency response.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
